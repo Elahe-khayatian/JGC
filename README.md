@@ -18,7 +18,7 @@ The original significance-testing function was modified to improve numerical sta
 
 - Handling NaN values in the input scores.
 - Detecting negligible score variation to avoid degenerate significance tests.
-- Adding a small numerical constant during Z-score normalization to prevent division by zero.
+- Adding a small numerical constant during Z-score normalization to prevent numerical instability.
 - Introducing a small Gaussian perturbation (jitter) to mitigate singular or nearly singular covariance estimates during MCD fitting.
 - Improving the robustness of MCD fitting through warning suppression, iterative adjustment of the support fraction, and a fallback covariance model for certain fitting failures.
 - Retaining the original threshold-based identification of insignificant and weak scores, with an explicit Boolean-mask implementation for weak-score selection.
