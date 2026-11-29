@@ -19,8 +19,10 @@ def significance_test_mcd_robust(self, signed_scores, sd_cutoff, assume_centered
            return np.array([], dtype=int)
 
        # 3. Z-score calculation
-       # These are your standardized scores used for the robust outlier detection
-       fitscore = (signed_scores - mean_score) / (sd_score)
+       # These are the standardized scores used for the robust outlier detection
+       # A small epsilon (1e-15) is added to the denominator for numerical stability,
+       # preventing division by an extremely small standard deviation.
+       fitscore = (signed_scores - mean_score) / (sd_score + 1e-15)
 
        # 4. THE STABILITY FIX (Crucial for 'Not Full Rank' errors)
        # We add a tiny amount of 'jitter' to the Z-scores. 
@@ -109,3 +111,4 @@ def significance_test_mcd_robust(self, signed_scores, sd_cutoff, assume_centered
 
        # Sort by absolute magnitude of the original scores (Descending)
        return sig_idx[np.argsort(np.abs(signed_scores[sig_idx]))[::-1]]
+
