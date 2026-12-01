@@ -3,10 +3,15 @@
 This repository contains the experimental data and modified significance-testing code used in our analysis of neuronal activity for the paper entitled *“Directed Functional Connectivity of in Vitro Brain Cells.”*
 ## Repository Contents
 
-- Real experimental data: The repository includes real neuronal culture data provided by Wagenaar et al. (2006):
+-RealData: This folder contains the `Id.spk.txt.bz2` files comprising real neuronal culture data provided by Wagenaar et al. (2006):
 
-  Wagenaar, D. A., Pine, J., & Potter, S. M. (2006). An extremely rich repertoire of bursting patterns during the development of cortical cultures. *BMC Neuroscience, 7*, 11.
+Wagenaar, D. A., Pine, J., & Potter, S. M. (2006). An extremely rich repertoire of bursting patterns during the development of cortical cultures. *BMC Neuroscience, 7*, 11.
 
+The folder also includes `.npy` files containing the representative networks reported in our paper. These files follow the naming convention `causal_binary_graph_Id_period_epoch.npy`, where:
+
+- `Id` identifies the original experimental dataset (`Id.spk.txt.bz2`) used to generate the network.
+- `period` specifies the recording period used for network inference.
+- `epoch` indicates the number of training epochs used by Jacobian Granger Causality (JGC) to infer the network.
 - Significancy-test.py: This file contains a modified implementation of the significance-testing function introduced by Suryadi et al. (2026):
 
   Suryadi, Chew, L. Y., & Ong, Y. S. (2026). Jacobian Granger causality for count and binary data with applications to causal network inference. *Scientific Reports, 16*, 3452.
