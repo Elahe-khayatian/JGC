@@ -1,7 +1,6 @@
 ## Repository Description
 
-This repository contains the real experimental data and modified significance-testing code used in our analysis of neuronal activity.
-
+This repository contains the experimental data and modified significance-testing code used in our analysis of neuronal activity for the paper entitled *“Directed Functional Connectivity of in Vitro Brain Cells.”*
 ## Repository Contents
 
 - Real experimental data: The repository includes real neuronal culture data provided by Wagenaar et al. (2006):
