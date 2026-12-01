@@ -12,13 +12,13 @@ The folder also includes `.npy` files containing the adjacency matrices of repre
 - `Id` identifies the original experimental dataset (`Id.spk.txt.bz2`) used to generate the network.
 - `period` specifies the recording period used for network inference.
 - `epoch` indicates the number of training epochs used by Jacobian Granger Causality (JGC) to infer the network.
-- Significancy-test.py: This file contains a modified implementation of the significance-testing function introduced by Suryadi et al. (2026):
+- Significance_test.py: This file contains a modified version of the significance_test function introduced by Suryadi et al. (2026):
 
   Suryadi, Chew, L. Y., & Ong, Y. S. (2026). Jacobian Granger causality for count and binary data with applications to causal network inference. *Scientific Reports, 16*, 3452.
 
-## Modifications to the Significance-Testing Function
+## Modifications to the Significance_Test Function
 
-The original significance-testing function was modified to improve numerical stability and robustness when analysing continuous signed importance scores. The main modifications include:
+The original significance_test function was modified to improve numerical stability and robustness when analysing continuous signed importance scores. The main modifications include:
 
 - Handling NaN values in the input scores.
 - Detecting negligible score variation to avoid degenerate significance tests.
