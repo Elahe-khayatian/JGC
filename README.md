@@ -7,7 +7,7 @@ This repository contains the experimental data and modified significance-testing
 
 Wagenaar, D. A., Pine, J., & Potter, S. M. (2006). An extremely rich repertoire of bursting patterns during the development of cortical cultures. *BMC Neuroscience, 7*, 11.
 
-The folder also includes `.npy` files containing the representative networks reported in Section 3 of our paper. These files follow the naming convention `causal_binary_graph_Id_period_epoch.npy`, where:
+The folder also includes `.npy` files containing the adjacency matrices of representative networks reported in Section 3 of our paper. These files follow the naming convention `causal_binary_graph_Id_period_epoch.npy`, where:
 
 - `Id` identifies the original experimental dataset (`Id.spk.txt.bz2`) used to generate the network.
 - `period` specifies the recording period used for network inference.
