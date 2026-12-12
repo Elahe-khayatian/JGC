@@ -7,7 +7,7 @@ This repository contains the connectivity matrices and modified significance-tes
 
 - `Id` identifies the original experimental dataset (`Id.spk.txt.bz2`) used to generate the network, where the experimental dataset was provided by Wagenaar et al. (2006):
 
-Wagenaar, D. A., Pine, J., & Potter, S. M. (2006). An extremely rich repertoire of bursting patterns during the development of cortical cultures. *BMC Neuroscience, 7*, 11.
+  Wagenaar, D. A., Pine, J., & Potter, S. M. (2006). An extremely rich repertoire of bursting patterns during the development of cortical    cultures. *BMC Neuroscience, 7*, 11.
 
 - `period` specifies the recording period used for network inference.
 - `epoch` indicates the number of training epochs used by Jacobian Granger Causality (JGC) to infer the network.
