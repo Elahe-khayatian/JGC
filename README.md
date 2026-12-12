@@ -1,15 +1,14 @@
 ## Repository Description
 
-This repository contains the experimental data and modified significance-testing code used in our analysis of neuronal activity for the paper entitled *“Directed Functional Connectivity of in Vitro Brain Cells.”*
+This repository contains the connectivity matrices and modified significance-testing code used in our analysis of neuronal activity for the paper entitled *“Directed Functional Connectivity of in Vitro Brain Cells.”*
 ## Repository Contents
 
-**RealData**: This folder contains the `Id.spk.txt.bz2` files comprising real neuronal culture data provided by Wagenaar et al. (2006):
+**Connectivity-Matrices**: The folder includes `.npy` files containing the adjacency matrices of representative networks reported in Section 3 of our paper. These files follow the naming convention `causal_binary_graph_Id_period_epoch.npy`, where:
+
+- `Id` identifies the original experimental dataset (`Id.spk.txt.bz2`) used to generate the network, where the experimental dataset was provided by Wagenaar et al. (2006):
 
 Wagenaar, D. A., Pine, J., & Potter, S. M. (2006). An extremely rich repertoire of bursting patterns during the development of cortical cultures. *BMC Neuroscience, 7*, 11.
 
-The folder also includes `.npy` files containing the adjacency matrices of representative networks reported in Section 3 of our paper. These files follow the naming convention `causal_binary_graph_Id_period_epoch.npy`, where:
-
-- `Id` identifies the original experimental dataset (`Id.spk.txt.bz2`) used to generate the network.
 - `period` specifies the recording period used for network inference.
 - `epoch` indicates the number of training epochs used by Jacobian Granger Causality (JGC) to infer the network.
   
